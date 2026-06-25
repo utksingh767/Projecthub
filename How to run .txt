@@ -1,0 +1,38 @@
+our Daily Startup Routine
+1. Open VS Code & Your Terminal
+Open the Projecthub folder in VS Code. Open a fresh terminal (Ctrl + ~ or Terminal -> New Terminal). It should start at F:\Projecthub>.
+
+2. Start the Backend (The Brains)
+In that first terminal tab, type these commands and press Enter after each:
+
+Bash
+###cd server
+###python app.py
+Wait until you see "Database initialized successfully" and "Socket.IO ready". Leave this terminal running.
+
+3. Start the Frontend (The Interface)
+Now, you need a second terminal for the frontend.
+
+Click the Split Terminal icon (the split square at the top right of the terminal panel) or press Ctrl + Shift + 5.
+
+In this new terminal pane, type:
+
+Bash
+###cd client
+###npm run dev
+Wait until you see the green text saying VITE ready and the local link.
+
+4. Launch the App
+
+In your Vite terminal pane, hold down the Ctrl key and click on the link that says: http://localhost:5173/
+
+This opens the app in your browser.
+
+5. Log In
+Use the credentials your Python terminal gave you:
+
+Email: alex@devflow.com
+
+Password: password123
+
+And that's it! You are fully up and running. When you are done for the day, just click into each of those terminal panes and press Ctrl + C to shut both servers down gracefully.
